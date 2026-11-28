@@ -1,9 +1,16 @@
 # ===== 数据集 =====
 data/
 data2/
+data3/
+data_miku/
+data_px_style/
+
+# ===== 训练工具（含独立 venv）=====
+kohya_ss/
 
 # ===== 训练产物 / 采样 / checkpoint =====
 outputs/
+result/
 *.pt
 *.pth
 *.ckpt
